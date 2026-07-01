@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Book an Appointment — Meridian Health</title>
+<meta name="description" content="Book an appointment at Meridian Health or get in touch with our team. Same-week availability across 12 departments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect rx=%2222%22 width=%22100%22 height=%22100%22 fill=%22%230E7C7B%22/><rect x=%2244%22 y=%2226%22 width=%2212%22 height=%2248%22 fill=%22white%22/><rect x=%2226%22 y=%2244%22 width=%2248%22 height=%2212%22 fill=%22white%22/></svg>">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Meridian Health
+    </a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+18005551234">☎ +1 (800) 555-1234</a>
+      <a class="btn btn-primary btn-sm" href="contact.html#book">Book a visit</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Book an appointment or send us a message</h1>
+      <p>Use the form below to request a visit. For medical emergencies, call 911 or go to your nearest emergency room.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book">
+    <div class="wrap grid-2" style="align-items:flex-start;">
+      <div class="fade-up">
+        <p class="eyebrow">Appointment request</p>
+        <h2>Request a visit</h2>
+        <p style="color:var(--ink-soft);">Fill in your details and pick a time slot. We'll confirm by email or phone within one business day — this form does not auto-book a guaranteed slot.</p>
+
+        <div class="form-note">
+          <span aria-hidden="true">ℹ</span>
+          <span>This is a demo site. No real appointment data is transmitted or stored anywhere.</span>
+        </div>
+      </div>
+
+      <div>
+        <form id="bookingForm" class="card fade-up" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="fullName">Full name</label>
+              <input type="text" id="fullName" name="fullName" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="">Select a department</option>
+              <option>Primary Care</option>
+              <option>Cardiology</option>
+              <option>Orthopedics</option>
+              <option>Pediatrics</option>
+              <option>Dermatology</option>
+              <option>Mental Health</option>
+              <option>Pulmonology</option>
+              <option>Ophthalmology</option>
+              <option>Gastroenterology</option>
+              <option>Endocrinology</option>
+              <option>OB/GYN</option>
+              <option>Urgent Care</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="apptDate">Preferred date</label>
+            <input type="date" id="apptDate" name="apptDate" required>
+          </div>
+
+          <div class="field">
+            <label id="slotLabel">Available time slots</label>
+            <div class="slot-grid" id="slotGrid" role="group" aria-labelledby="slotLabel">
+              <button type="button" class="slot">9:00 AM</button>
+              <button type="button" class="slot">9:30 AM</button>
+              <button type="button" class="slot full" disabled>10:00 AM</button>
+              <button type="button" class="slot">10:30 AM</button>
+              <button type="button" class="slot">11:00 AM</button>
+              <button type="button" class="slot full" disabled>1:00 PM</button>
+              <button type="button" class="slot">1:30 PM</button>
+              <button type="button" class="slot">2:00 PM</button>
+              <button type="button" class="slot">2:30 PM</button>
+              <button type="button" class="slot full" disabled>3:00 PM</button>
+              <button type="button" class="slot">3:30 PM</button>
+              <button type="button" class="slot">4:00 PM</button>
+            </div>
+            <p id="slotHint" style="font-size:12.5px; color:var(--ink-soft); margin:6px 0 0;">Crossed-out times are already booked.</p>
+            <input type="hidden" id="selectedSlot" name="selectedSlot">
+          </div>
+
+          <div class="field">
+            <label for="reason">Reason for visit (optional)</label>
+            <textarea id="reason" name="reason" placeholder="Briefly describe what's going on..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Request appointment</button>
+        </form>
+
+        <div class="success-box" id="bookingSuccess"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO + MESSAGE -->
+  <section class="section-alt">
+    <div class="wrap grid-2">
+      <div class="fade-up">
+        <p class="eyebrow">Visit or call</p>
+        <h2>We're easy to reach</h2>
+        <div class="card" style="margin-top:18px;">
+          <h3 style="font-size:16px;">Main clinic</h3>
+          <p style="color:var(--ink-soft); margin-bottom:4px;">482 Harbor Lane, Suite 200<br>Portland, OR 97201</p>
+          <p style="color:var(--ink-soft); margin-bottom:0;">Mon–Fri 7:00 AM–7:00 PM · Sat 9:00 AM–2:00 PM</p>
+        </div>
+        <div class="card" style="margin-top:16px;">
+          <h3 style="font-size:16px;">Phone &amp; email</h3>
+          <p style="color:var(--ink-soft); margin-bottom:4px;">General: <a href="tel:+18005551234" style="color:var(--teal-deep);">+1 (800) 555-1234</a></p>
+          <p style="color:var(--ink-soft); margin-bottom:0;">Email: <a href="mailto:care@meridianhealth.example" style="color:var(--teal-deep);">care@meridianhealth.example</a></p>
+        </div>
+      </div>
+
+      <div class="fade-up">
+        <p class="eyebrow">General inquiries</p>
+        <h2>Send us a message</h2>
+        <form class="card" data-quick-form>
+          <div class="field">
+            <label for="msgName">Name</label>
+            <input type="text" id="msgName" required>
+          </div>
+          <div class="field">
+            <label for="msgEmail">Email</label>
+            <input type="email" id="msgEmail" required>
+          </div>
+          <div class="field">
+            <label for="msgBody">Message</label>
+            <textarea id="msgBody" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" style="color:#fff;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          Meridian Health
+        </a>
+        <p>Modern, accessible care across 12 specialties — built around how patients actually live.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Patients</h4>
+        <ul>
+          <li><a href="contact.html#book">Book an appointment</a></li>
+          <li><a href="contact.html">Insurance &amp; billing</a></li>
+          <li><a href="contact.html">Patient portal</a></li>
+          <li><a href="tel:+18005551234">Urgent care line</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>482 Harbor Lane, Suite 200</li>
+          <li>Portland, OR 97201</li>
+          <li><a href="tel:+18005551234">+1 (800) 555-1234</a></li>
+          <li><a href="mailto:care@meridianhealth.example">care@meridianhealth.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Meridian Health. All rights reserved.</span>
+      <span>This is a demo website — not a real medical provider.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
